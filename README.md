@@ -1,9 +1,9 @@
 ## Calender
 
 **Today's Date**
-Tuesday, December 29, 2026 (`2026-12-29` UTC)
+Wednesday, December 30, 2026 (`2026-12-30` UTC)
 
-Day 363 of 365 | Week 53 | Leap Year: No
+Day 364 of 365 | Week 53 | Leap Year: No
 
 ### Month Calender — December 2026
 
@@ -13,10 +13,10 @@ Day 363 of 365 | Week 53 | Leap Year: No
   6   7   8   9  10  11  12
  13  14  15  16  17  18  19
  20  21  22  23  24  25  26
- 27  28 [29] 30  31
+ 27  28  29 [30] 31
 ```
 
-> `[29]` marks today's date in UTC.
+> `[30]` marks today's date in UTC.
 
 ### Year Calender — 2026
 
@@ -150,7 +150,7 @@ Day 363 of 365 | Week 53 | Leap Year: No
   6   7   8   9  10  11  12
  13  14  15  16  17  18  19
  20  21  22  23  24  25  26
- 27  28 [29] 30  31
+ 27  28  29 [30] 31
 ```
 
 ---
