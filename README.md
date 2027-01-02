@@ -1,15 +1,15 @@
 ## Calender
 
 **Today's Date**
-Friday, January 01, 2027 (`2027-01-01` UTC)
+Saturday, January 02, 2027 (`2027-01-02` UTC)
 
-Day 1 of 365 | Week 53 | Leap Year: No
+Day 2 of 365 | Week 53 | Leap Year: No
 
 ### Month Calender — January 2027
 
 ```text
   S   M   T   W   T   F   S
-                    [ 1]  2
+                      1 [ 2]
   3   4   5   6   7   8   9
  10  11  12  13  14  15  16
  17  18  19  20  21  22  23
@@ -17,7 +17,7 @@ Day 1 of 365 | Week 53 | Leap Year: No
  31
 ```
 
-> `[ 1]` marks today's date in UTC.
+> `[ 2]` marks today's date in UTC.
 
 ### Year Calender — 2027
 
@@ -25,7 +25,7 @@ Day 1 of 365 | Week 53 | Leap Year: No
 
 ```text
   S   M   T   W   T   F   S
-                    [ 1]  2
+                      1 [ 2]
   3   4   5   6   7   8   9
  10  11  12  13  14  15  16
  17  18  19  20  21  22  23
